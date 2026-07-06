@@ -30,7 +30,7 @@ provenance, extraction status, and a safe scoped path.
 ## Run
 
 ```bash
-python3 apps/life-os-core/run_backend.py --port 8765
+python3 run_backend.py --host 127.0.0.1 --port 8765
 ```
 
 Open:
@@ -42,6 +42,5 @@ http://127.0.0.1:8765/
 ## Checks
 
 ```bash
-PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s apps/life-os-core/tests
-PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_brain.py
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests
 ```
