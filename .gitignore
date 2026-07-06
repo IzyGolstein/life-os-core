@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.sqlite
+*.sqlite3
+*.db
+*.duckdb
+generated/
+tmp/
